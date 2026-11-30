@@ -1,0 +1,43 @@
+# 资料与出处
+
+## 原论文
+
+**The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions**
+
+Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、Zheng Wang、Zhihang Fu、Jieping Ye。Alibaba Group。
+
+- [阅读本站 PDF](papers/rsi-agents-survey.pdf)
+- [Preprints.org 预印本](https://www.preprints.org/manuscript/202608.0051)：2026 年 8 月 3 日发布，v1。
+- DOI：[10.20944/preprints202608.0051.v1](https://doi.org/10.20944/preprints202608.0051.v1)
+- [原作者项目网站](https://self-improving-agent.com/)
+- [原作者配套文献库](https://github.com/D2I-ai/awesome-recursive-self-improving-agents)
+
+## 章节与原文页码
+
+以下页码对应本站收录的 70 页 PDF；章节交界可能位于同一页。
+
+| 内容 | PDF 页码 |
+|:---|:---|
+| 第一章：引言 | [1–4](papers/rsi-agents-survey.pdf#page=1) |
+| 第二章：自改进智能体基础 | [5–9](papers/rsi-agents-survey.pdf#page=5) |
+| 第三章：智能体框架自改进 | [9–23](papers/rsi-agents-survey.pdf#page=9) |
+| 第四章：智能体数据系统自改进 | [23–32](papers/rsi-agents-survey.pdf#page=23) |
+| 第五章：智能体训练器自改进 | [32–50](papers/rsi-agents-survey.pdf#page=32) |
+| 第六章：多组件协同改进 | [50–51](papers/rsi-agents-survey.pdf#page=50) |
+| 第七章：开放问题与研究方向 | [51–53](papers/rsi-agents-survey.pdf#page=51) |
+| 第八章：结论 | [53](papers/rsi-agents-survey.pdf#page=53) |
+| 参考文献 | [53–70](papers/rsi-agents-survey.pdf#page=53) |
+
+## 内容与图示说明
+
+本站是围绕原论文制作的中文学习笔记，不是论文作者的官方网站。第 1–7 章正文基于提供的[中文梳理](sources/reading-notes.md)，第 8 章依据原文结论补充；章节导读、速查表和交互讲解是辅助阅读内容。
+
+原文校对时，第七章“现有系统多停留在 L4”的表述调整为“近期系统已在特定领域展示自改进”，避免把特定领域的改进能力直接归为 L4。原始梳理另行保留，供对照阅读。
+
+论文原图以“原文 Figure”标注，并链接到 PDF 页面。本站使用的 Figure 1（第 2 页）和 Figure 7（第 33 页）从提供的 PDF 裁切导出，未改动图内内容。
+
+原论文与原作者图示采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；归属原作者，具体版本与许可见预印本页面。中文解释应与原文对照阅读，代表工作的名称沿用原有梳理。
+
+## 网站源码
+
+[MERCYAI / RSI-Agents](https://github.com/MERCYAI/RSI-Agents)

@@ -1,0 +1,68 @@
+project:
+  type: book
+  output-dir: _book
+  post-render:
+    - python scripts/finalize_html.py
+  resources:
+    - assets/
+    - papers/
+    - sources/reading-notes.md
+    - .nojekyll
+
+lang: zh
+
+book:
+  title: "RSI Agents"
+  subtitle: "递归自改进智能体 · 中文精读"
+  author: "整理：MERCYAI"
+  site-url: https://mercyai.github.io/RSI-Agents/
+  repo-url: https://github.com/MERCYAI/RSI-Agents
+  repo-actions: [source]
+  favicon: assets/favicon.svg
+  search:
+    type: overlay
+  sidebar:
+    style: docked
+    collapse-level: 2
+    title: "RSI Agents"
+  chapters:
+    - index.qmd
+    - 01-introduction.qmd
+    - 02-foundations.qmd
+    - 03-harness.qmd
+    - 04-data.qmd
+    - 05-trainer.qmd
+    - 06-co-improvement.qmd
+    - 07-open-problems.qmd
+    - 08-conclusion.qmd
+    - glossary.qmd
+    - resources.qmd
+  page-footer:
+    left: "中文学习笔记 · 原论文及图示版权归原作者"
+    right:
+      - text: "资料与出处"
+        href: resources.qmd
+      - text: "GitHub"
+        href: https://github.com/MERCYAI/RSI-Agents
+
+format:
+  html:
+    theme:
+      - cosmo
+      - assets/site.scss
+    toc: true
+    toc-depth: 3
+    toc-title: "本页内容"
+    number-sections: false
+    code-copy: true
+    link-external-newwindow: true
+    smooth-scroll: true
+    html-math-method:
+      method: mathjax
+      url: assets/vendor/mathjax/tex-chtml-full.js
+    include-after-body: includes/scripts.html
+    fig-responsive: true
+    anchor-sections: true
+
+execute:
+  freeze: auto

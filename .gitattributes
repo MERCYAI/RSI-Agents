@@ -1,0 +1,6 @@
+* text=auto eol=lf
+assets/vendor/** -text -diff
+*.png binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

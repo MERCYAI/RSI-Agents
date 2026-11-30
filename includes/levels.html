@@ -1,0 +1,19 @@
+```{=html}
+<div class="rsi-explorer" data-rsi-explorer>
+  <p class="rsi-widget-title">从人工改进到通用递归自改进</p>
+  <p class="rsi-widget-intro">比较三个问题：谁完成改进闭环，改进机制能否被改写，改进能力能迁移到多大范围。</p>
+  <div class="rsi-tabs" aria-label="选择自改进等级" hidden>
+    <button class="rsi-tab" id="level-tab-1" data-panel="level-1" type="button"><span class="rsi-tab-symbol">L1</span><span class="rsi-tab-caption">人工改进</span></button>
+    <button class="rsi-tab" id="level-tab-2" data-panel="level-2" type="button"><span class="rsi-tab-symbol">L2</span><span class="rsi-tab-caption">辅助改进</span></button>
+    <button class="rsi-tab" id="level-tab-3" data-panel="level-3" type="button"><span class="rsi-tab-symbol">L3</span><span class="rsi-tab-caption">程序化自改进</span></button>
+    <button class="rsi-tab" id="level-tab-4" data-panel="level-4" type="button"><span class="rsi-tab-symbol">L4</span><span class="rsi-tab-caption">有界 RSI</span></button>
+    <button class="rsi-tab" id="level-tab-5" data-panel="level-5" type="button"><span class="rsi-tab-symbol">L5</span><span class="rsi-tab-caption">通用 RSI</span></button>
+  </div>
+  <div class="rsi-panel" id="level-1"><h4>L1 · 人工改进</h4><dl><dt>候选提议</dt><dd>由人工主导。</dd><dt>修改与验证</dt><dd>由外部人工开发、评估和部署。</dd><dt>Imp 能否自主改写</dt><dd>不能；改进机制由人工维护。</dd><dt>范围与边界</dt><dd>系统以既定方式执行任务，没有自主改进闭环。</dd></dl></div>
+  <div class="rsi-panel" id="level-2"><h4>L2 · 辅助改进</h4><dl><dt>候选提议</dt><dd>系统可以提供候选修改或诊断依据。</dd><dt>修改与验证</dt><dd>实质性修改与验证仍由人工完成。</dd><dt>Imp 能否自主改写</dt><dd>不能；改进机制由人工维护。</dd><dt>范围与边界</dt><dd>属于自改进的前驱阶段，尚未形成自主改进闭环。</dd></dl></div>
+  <div class="rsi-panel" id="level-3"><h4>L3 · 程序化自改进</h4><dl><dt>候选提议</dt><dd>系统自主提出运行组件的候选更新。</dd><dt>修改与验证</dt><dd>系统自主应用并验证修改。</dd><dt>Imp 能否自主改写</dt><dd>不能；支配改进的规则固定或由外部维护。</dd><dt>范围与边界</dt><dd>可以改进 M、H、D、T，但还没有把“如何改进”纳入自主修改范围。</dd></dl></div>
+  <div class="rsi-panel" id="level-4"><h4>L4 · 有界递归自改进</h4><dl><dt>候选提议</dt><dd>系统自主提出候选，包括对自身改进机制的修改。</dd><dt>修改与验证</dt><dd>系统自主验证、应用，并支持持续演进。</dd><dt>Imp 能否自主改写</dt><dd>可以；具备自我指涉的递归能力。</dd><dt>范围与边界</dt><dd>持续改进成立于有界任务领域、环境或其他约束之内。</dd></dl></div>
+  <div class="rsi-panel" id="level-5"><h4>L5 · 通用递归自改进</h4><dl><dt>候选提议</dt><dd>具有 L4 的自主改进能力。</dd><dt>修改与验证</dt><dd>具有 L4 的自主闭环与长期演进能力。</dd><dt>Imp 能否自主改写</dt><dd>可以，并能迁移有效的改进机制。</dd><dt>范围与边界</dt><dd>改进能力可跨广泛且持续变化的任务领域迁移，超越狭窄任务空间或特定基准。</dd></dl></div>
+  <p class="rsi-widget-note"><strong>两个关键跨越：</strong>L2 → L3 是改进闭环的自主化；L3 → L4 是改进机制自身进入可修改范围。L4 → L5 进一步要求广泛迁移。</p>
+</div>
+```

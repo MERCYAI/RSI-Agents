@@ -1,0 +1,27 @@
+```{=html}
+<div class="rsi-explorer" data-rsi-explorer>
+  <p class="rsi-widget-title">训练器为什么需要三层改进循环？</p>
+  <p class="rsi-widget-intro">区分“在训练中调整”“用实验搜索训练器”和“改写组织实验的机制”。三者改变的对象与证据跨度不同。</p>
+  <div class="rsi-tabs" aria-label="选择训练器改进循环" hidden>
+    <button class="rsi-tab" id="loop-tab-inner" data-panel="loop-inner" type="button"><span class="rsi-tab-symbol">内循环</span><span class="rsi-tab-caption">活跃训练中的适配</span></button>
+    <button class="rsi-tab" id="loop-tab-outer" data-panel="loop-outer" type="button"><span class="rsi-tab-symbol">外循环</span><span class="rsi-tab-caption">跨实验的候选搜索</span></button>
+    <button class="rsi-tab" id="loop-tab-meta" data-panel="loop-meta" type="button"><span class="rsi-tab-symbol">元循环</span><span class="rsi-tab-caption">改进机制自身演化</span></button>
+  </div>
+  <div class="rsi-panel" id="loop-inner">
+    <h4>内循环 · 更新当前训练中的 T</h4>
+    <div class="rsi-flow" aria-label="运行证据驱动训练器调整并影响后续更新"><span class="rsi-flow-step">运行证据</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">调整训练器状态</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">后续训练更新</span></div>
+    <dl><dt>改动对象</dt><dd>监督设计、优化策略、训练基础设施。</dd><dt>依据什么证据</dt><dd>当前运行的表现、梯度噪声、吞吐、负载与诊断信息。</dd><dt>时间尺度</dt><dd>单次活跃训练谱系内部；无需先把修改作为独立候选跑完一轮实验。</dd><dt>必要边界</dt><dd>改变必须保留并影响后续训练。固定规则对不同样本输出不同分数，不自动构成训练器自改进。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="loop-outer">
+    <h4>外循环 · 通过实验选择更好的 T</h4>
+    <div class="rsi-flow" aria-label="实验诊断产生候选，经评估后留存版本"><span class="rsi-flow-step">实验诊断</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">候选搜索</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">评估与留存</span></div>
+    <dl><dt>改动对象</dt><dd>训练配置、学习目标与信号，或可执行训练流程。</dd><dt>依据什么证据</dt><dd>候选实际训练后的效果，以及可追溯的日志、版本和对照实验。</dd><dt>时间尺度</dt><dd>跨实验比较候选，决定拒绝、继续评估或晋升保留版本。</dd><dt>必要边界</dt><dd>需要明确初始状态、预算、评测集与晋升规则；内部训练奖励不能替代独立的效用验证。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="loop-meta">
+    <h4>元循环 · 更新“如何改进”的 Imp</h4>
+    <div class="rsi-flow" aria-label="训练实验证据更新改进机制并影响后续实验"><span class="rsi-flow-step">训练实验证据</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">更新改进机制</span><span class="rsi-flow-sep" aria-hidden="true">→</span><span class="rsi-flow-step">后续实验决策</span></div>
+    <dl><dt>改动对象</dt><dd>负责改进决策的模型参数，或组织诊断、搜索、验证与资源分配的持久运行逻辑。</dd><dt>依据什么证据</dt><dd>真实模型训练实验的结果，而非仅对候选方案的自述评价。</dd><dt>时间尺度</dt><dd>跨越多次实验，改变此后如何产生与组织训练器改进。</dd><dt>必要边界</dt><dd>可修改接口、预算、受保护评估信号等高阶约束仍可能固定；递归不等于无约束修改。</dd></dl>
+  </div>
+  <p class="rsi-widget-note">这里描述的是三个功能层面。是否进入元循环，取决于实验证据有没有更新持久化的改进机制，并非只看是否存在多层代码循环。</p>
+</div>
+```

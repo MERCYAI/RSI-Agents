@@ -1,0 +1,39 @@
+```{=html}
+<div class="rsi-explorer" data-rsi-explorer>
+  <p class="rsi-widget-title">五个组件，共同构成自改进系统</p>
+  <p class="rsi-widget-intro">模型负责能力，框架负责执行，数据与训练连接经验和参数，改进机制决定整个系统如何更新。</p>
+  <div class="rsi-tabs" aria-label="选择系统组件" hidden>
+    <button class="rsi-tab" id="component-tab-m" data-panel="component-m" type="button"><span class="rsi-tab-symbol">M</span><span class="rsi-tab-caption">基础模型</span></button>
+    <button class="rsi-tab" id="component-tab-h" data-panel="component-h" type="button"><span class="rsi-tab-symbol">H</span><span class="rsi-tab-caption">智能体框架</span></button>
+    <button class="rsi-tab" id="component-tab-d" data-panel="component-d" type="button"><span class="rsi-tab-symbol">D</span><span class="rsi-tab-caption">数据系统</span></button>
+    <button class="rsi-tab" id="component-tab-t" data-panel="component-t" type="button"><span class="rsi-tab-symbol">T</span><span class="rsi-tab-caption">训练器</span></button>
+    <button class="rsi-tab" id="component-tab-imp" data-panel="component-imp" type="button"><span class="rsi-tab-symbol">Imp</span><span class="rsi-tab-caption">改进机制</span></button>
+  </div>
+  <div class="rsi-panel" id="component-m">
+    <h4>M · 基础模型</h4>
+    <p>提供理解、推理、规划、代码生成和工具使用等能力，是系统的参数化核心。</p>
+    <dl><dt>持续改变什么</dt><dd>模型参数，以及由参数承载的能力与行为。</dd><dt>怎样连接其他组件</dt><dd>接收 H 构造的上下文并给出动作决策；通过 T 消费 D 提供的训练经验，形成参数更新。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="component-h">
+    <h4>H · 智能体框架</h4>
+    <p>组织模型与环境之间的执行过程，管理记忆、技能、工具、提示词、工作流与长上下文。</p>
+    <dl><dt>持续改变什么</dt><dd>模型外部的运行状态、控制逻辑和可执行代码，无需改变基础模型权重。</dd><dt>怎样连接其他组件</dt><dd>为 M 构造输入，执行模型给出的动作，收集观察并记录轨迹；这些轨迹成为 D 的输入。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="component-d">
+    <h4>D · 智能体数据系统</h4>
+    <p>管理训练与评估数据的生命周期，包括环境、任务和轨迹的生产，以及课程与数据利用。</p>
+    <dl><dt>持续改变什么</dt><dd>数据生成、验证、筛选和调度机制，使经验适配系统当前的能力边界。</dd><dt>怎样连接其他组件</dt><dd>将交互轨迹与产物转为训练或评估数据；向 T 提供训练输入，也向 Imp 提供改进证据。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="component-t">
+    <h4>T · 智能体训练器</h4>
+    <p>把数据和经验转化为模型的持久化参数更新，包含监督设计、优化策略与训练基础设施。</p>
+    <dl><dt>持续改变什么</dt><dd>监督信号的生成方式、学习目标和更新规则，以及训练执行与资源配置。</dd><dt>怎样连接其他组件</dt><dd>接收 D 提供的数据、更新 M；训练和评估结果又为后续的数据、框架及训练器改进提供反馈。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="component-imp">
+    <h4>Imp · 改进机制</h4>
+    <p>决定改哪个组件、提出什么候选、怎样评估，以及如何把修改整合进后续版本。</p>
+    <dl><dt>四个功能阶段</dt><dd>诊断瓶颈 → 提出候选 → 评估方案 → 整合修改。</dd><dt>递归性从何而来</dt><dd>Imp 本身属于系统状态。当改进证据还能更新 Imp，系统便开始改变“如何改进”的机制。</dd></dl>
+  </div>
+  <p class="rsi-widget-note"><strong>阅读提示：</strong>五组件是耦合关系。一次迭代可以只改其中一部分；模型变强、框架变化与改进机制变化是不同层面的更新。</p>
+</div>
+```
