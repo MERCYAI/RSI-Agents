@@ -13,7 +13,7 @@ lang: zh
 
 book:
   title: "RSI Agents"
-  subtitle: "递归自改进智能体 · 中文精读"
+  subtitle: "递归自改进智能体 · 综述精读与具身研究专题"
   author: "整理：MERCYAI"
   site-url: https://mercyai.github.io/RSI-Agents/
   repo-url: https://github.com/MERCYAI/RSI-Agents
@@ -27,14 +27,25 @@ book:
     title: "RSI Agents"
   chapters:
     - index.qmd
-    - 01-introduction.qmd
-    - 02-foundations.qmd
-    - 03-harness.qmd
-    - 04-data.qmd
-    - 05-trainer.qmd
-    - 06-co-improvement.qmd
-    - 07-open-problems.qmd
-    - 08-conclusion.qmd
+    - part: "综述精读"
+      chapters:
+        - 01-introduction.qmd
+        - 02-foundations.qmd
+        - 03-harness.qmd
+        - 04-data.qmd
+        - 05-trainer.qmd
+        - 06-co-improvement.qmd
+        - 07-open-problems.qmd
+        - 08-conclusion.qmd
+    - part: "具身 RSI 专题"
+      chapters:
+        - embodied-overview.qmd
+        - embodied-foundations.qmd
+        - embodied-harness-policy.qmd
+        - embodied-improvers.qmd
+        - embodied-world-models.qmd
+        - embodied-evaluation.qmd
+        - embodied-roadmap.qmd
     - glossary.qmd
     - resources.qmd
   page-footer:
@@ -50,6 +61,7 @@ format:
     theme:
       - cosmo
       - assets/site.scss
+      - assets/embodied.scss
     toc: true
     toc-depth: 3
     toc-title: "本页内容"

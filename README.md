@@ -1,8 +1,8 @@
-# RSI Agents · 递归自改进智能体中文精读
+# RSI Agents · 综述精读与具身 RSI 专题
 
 使用 **Quarto Books** 构建的中文论文学习网站，基于 *The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions*。
 
-站点地址（部署成功后可用）：https://mercyai.github.io/RSI-Agents/
+站点地址：[RSI Agents](https://mercyai.github.io/RSI-Agents/)
 
 ## 内容
 
@@ -11,6 +11,9 @@
 - 原文 PDF 与两张带出处的论文图示。
 - 本地 MathJax 资源，无需远程字体或数学公式 CDN。
 - 第 1–7 章基于提供的中文梳理并校对必要表述，第 8 章据原文结论补充。
+- 七章具身 RSI 专题（核验截止 2026-11-30）：19 篇工作导航、基础方法、Harness × Policy、改进器与课程、世界模型、证据评测及研究路线。
+- 可按路线与关键词筛选论文；关闭 JavaScript 仍可阅读全部目录。
+- 逐篇标注版本、更新对象、反馈、实现状态与实验边界，区分原文发现和研究建议。
 
 ## 本地阅读与编辑
 
@@ -21,6 +24,8 @@ quarto preview
 ```
 
 直接编辑根目录下对应的 `.qmd` 文件。`sources/reading-notes.md` 保留最初的中文梳理；修改它不会自动覆盖已编辑的网站章节。
+
+具身论文导航位于 `includes/embodied-catalog.html`，交互与样式分别位于 `assets/embodied.js`、`assets/embodied.scss`。更新论文时同步核对章节与导航的版本、代码状态。
 
 ```sh
 quarto render

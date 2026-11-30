@@ -74,7 +74,7 @@ div.callout-note.callout { border-left-color: var(--rsi-teal); }
 .table > :not(caption) > * > * { border-bottom-color: var(--rsi-line); }
 pre, code { overflow-wrap: anywhere; }
 p code, li code, td code { white-space: normal; overflow-wrap: anywhere; }
-.math.display { overflow-x: auto; padding: .35rem 0; }
+.math.display { display: block; max-width: 100%; overflow-x: auto; padding: .35rem 0; }
 .source-note { font-size: .9rem; color: var(--rsi-muted); padding: .75rem 0; border-bottom: 1px solid var(--rsi-line); }
 .hero-kicker { color: var(--rsi-teal); font-size: .875rem; font-weight: 700; letter-spacing: .08em; margin-bottom: .75rem; }
 .hero-intro { font-size: 1.17rem; color: var(--rsi-muted); line-height: 1.9; max-width: 44rem; }

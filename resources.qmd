@@ -38,6 +38,28 @@ Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、
 
 原论文与原作者图示采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；归属原作者，具体版本与许可见预印本页面。中文解释应与原文对照阅读，代表工作的名称沿用原有梳理。
 
-## 网站源码
+## 具身 RSI 专题的范围与核验
+
+专题核验截止 **2026-11-30**，以提供的调研清单为起点，覆盖 **19 篇**方向综述、方法与评测工作。它是围绕研究问题组织的专题综述，未执行穷尽数据库检索，不构成系统综述或完整领域排行榜。
+
+方法事实优先依据论文原文的方法、实验与局限章节；发表状态对照正式论文集或期刊页面；代码状态依据作者链接的仓库与说明。各篇入口与版本见[工作导航](embodied-overview.qmd)，详细来源链接紧随对应结论。没有运行外部论文代码或独立复现实验，代码仓库存在也不等于完整管线已发布。
+
+本专题由 AI 辅助检索、核对与编写。正文以“阅读分析”“本文建议”等方式区分综合解读与原论文发现；[研究方向](embodied-roadmap.qmd)属于待验证方案，未宣称新颖性已经得到查重确认。近期预印本可能修订，复现时应记录确切版本、代码提交和基准协议。
+
+### 本次核对中需要特别留意的区别
+
+| 项目 | 本站采用的解释 | 详细阅读 |
+|:---|:---|:---|
+| EmbodiedRSI / EmbodiRSI | 两篇不同工作，不能混用名称、机制与实验 | [改进器](embodied-improvers.qmd)、[策略](embodied-harness-policy.qmd) |
+| World-VLA-Loop | 使用 v2；迭代实验从固定初始化重新训练，数据跨轮积累 | [世界模型章节](embodied-world-models.qmd) |
+| ESI | 框架允许多组件更新，但主训练实验固定提示词与技能目录 | [策略章节](embodied-harness-policy.qmd) |
+| EmbodiedRSI | 执行基础模型冻结，PPO 记忆管理器仍有训练；实机底座预先适配 | [改进器章节](embodied-improvers.qmd) |
+| EmbodiRSI | 训练期恢复使用仿真特权信息，最终自主执行另行解释 | [策略章节](embodied-harness-policy.qmd) |
+| Real2Worlds2Real | 可执行仿真世界与流程技能，不能混同视频预测世界模型 | [世界模型章节](embodied-world-models.qmd) |
+| LoopROS | 采用 Preprints.org v2；不沿用搜索可能返回的旧版标题或分数 | [改进器章节](embodied-improvers.qmd) |
+
+专题中的成功率不跨不同基准、子集、重试、接管或反馈权限直接排序。实验建议强调独立测试、预算匹配和知识继承对照，详见[证据与评测](embodied-evaluation.qmd)。
+
+## 网站源码与维护
 
 [MERCYAI / RSI-Agents](https://github.com/MERCYAI/RSI-Agents)

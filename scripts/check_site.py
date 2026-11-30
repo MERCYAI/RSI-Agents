@@ -26,7 +26,10 @@ class Page(HTMLParser):
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else '_book').resolve()
     paths = sorted(root.glob('*.html'))
-    assert len(paths) == 11, f'Expected 11 book pages, found {len(paths)}'
+    source_root = Path(__file__).resolve().parent.parent
+    expected = {p.stem for p in source_root.glob('*.qmd')}
+    actual = {p.stem for p in paths}
+    assert actual == expected, f'Book pages differ: missing={expected - actual}, extra={actual - expected}'
     pages = {p.resolve(): Page(p) for p in paths}
     failures = []
     checked = 0
