@@ -42,6 +42,7 @@ book:
         - embodied-overview.qmd
         - embodied-foundations.qmd
         - embodied-harness-policy.qmd
+        - roboevo2.qmd
         - embodied-improvers.qmd
         - embodied-world-models.qmd
         - embodied-evaluation.qmd

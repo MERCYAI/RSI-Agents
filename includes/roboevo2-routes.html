@@ -1,0 +1,24 @@
+```{=html}
+<div class="rsi-explorer" data-rsi-explorer>
+  <p class="rsi-widget-title">同一个失败，三条修复路径</p>
+  <p class="rsi-widget-intro">三条路径都在 P2H 中搜索；当前动作策略的参数保持冻结。</p>
+  <div class="rsi-tabs" aria-label="选择 P2H 修复路径" hidden>
+    <button class="rsi-tab" id="robo-route-tab-code" data-panel="robo-route-code" type="button"><span class="rsi-tab-symbol">Code</span><span class="rsi-tab-caption">修改可执行技能</span></button>
+    <button class="rsi-tab" id="robo-route-tab-icl" data-panel="robo-route-icl" type="button"><span class="rsi-tab-symbol">Code + ICL</span><span class="rsi-tab-caption">已有演示提供线索</span></button>
+    <button class="rsi-tab" id="robo-route-tab-policy" data-panel="robo-route-policy" type="button"><span class="rsi-tab-symbol">Code + Policy</span><span class="rsi-tab-caption">调用当前运动能力</span></button>
+  </div>
+  <div class="rsi-panel" id="robo-route-code">
+    <h3>先复用，再修改控制程序</h3>
+    <dl><dt>使用什么</dt><dd>失败观测、动作历史、执行反馈、已有代码技能与记忆。</dd><dt>怎么修复</dt><dd>先尝试已有技能；仍失败时，修改运动目标、抓取与接触策略、阶段切换及恢复逻辑。</dd><dt>策略的角色</dt><dd>这一分支不调用神经策略来执行修复，也不引入 Code+ICL 的演示上下文。</dd><dt>阅读理解</dt><dd>适合考察可由明确程序修改解决的瓶颈，例如目标位姿、条件判断或步骤顺序。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="robo-route-icl">
+    <h3>借助演示改代码，不在此处微调策略</h3>
+    <dl><dt>使用什么</dt><dd>从初始演示集 D₀ 随机取一条目标任务演示，加入搜索上下文。</dd><dt>怎么修复</dt><dd>提取操作顺序、相对物体运动、双臂协同和夹爪时序，修改程序后再执行验证。</dd><dt>策略的角色</dt><dd>参数仍冻结；演示指导的是代码生成与修改，不是这个阶段的梯度训练。</dd><dt>阅读理解</dt><dd>“无需额外人类演示”不等于这条路径没有使用已有演示。</dd></dl>
+  </div>
+  <div class="rsi-panel" id="robo-route-policy">
+    <h3>把策略作为可调用的运动能力</h3>
+    <dl><dt>使用什么</dt><dd>已有代码技能、记忆，以及当前神经策略。</dd><dt>怎么修复</dt><dd>调整子目标、技能组合、策略调用时机、控制交接条件与失败恢复。</dd><dt>策略的角色</dt><dd>负责它已经擅长的动作片段；P2H 不更新其权重，H2P 才统一训练。</dd><dt>阅读理解</dt><dd>下一轮策略变强后，同一软件框架可以利用更强的运动原语，这是反向反馈的重要接口。</dd></dl>
+  </div>
+  <p class="rsi-widget-note">各分支至多提交一个经验证的成功候选，再在匹配条件下比较平滑度。路径的适用性解释用于帮助阅读，不是论文对所有任务的完备分类。</p>
+</div>
+```

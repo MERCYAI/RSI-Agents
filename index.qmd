@@ -1,6 +1,6 @@
 ---
 title: "递归自改进智能体"
-description: "八章综述精读与七章具身 RSI 专题：19 篇相关工作、主要路线、方法证据、评测与研究方向。"
+description: "综述精读与具身 RSI 专题：19 篇相关工作、RoboEvo² 深入讲解、主要路线、评测与研究方向。"
 toc: false
 ---
 
@@ -12,6 +12,8 @@ toc: false
 让智能体学会改进自己。
 
 从完成一次任务，到积累可复用的经验，再到更新“如何改进”的机制。本书以八章综述建立框架，并用七章具身 RSI 专题讨论机器人、VLA、世界模型与改进器的研究路线。
+
+新增 [RoboEvo² 论文精读](roboevo2.qmd)：从三路径修复到 CPD 公式，结合阅读笔记逐步解释方法与实验。
 :::
 
 ::: {.hero-links}
@@ -39,6 +41,7 @@ toc: false
 |:---|:---|
 | 具身 RSI 有哪些主要路线和代表工作？ | [专题总览 · 19 篇工作导航](embodied-overview.qmd) |
 | 如何把 Agent 修复经验交给 VLA？ | [Harness 与策略共同改进](embodied-harness-policy.qmd) |
+| RoboEvo² 的 P2H、H2P 与 CPD 具体怎样工作？ | [RoboEvo² · 论文精读](roboevo2.qmd) |
 | 怎样改进实验选择、工具、记忆与课程？ | [改进器与软件系统](embodied-improvers.qmd) |
 | 世界模型怎样参与机器人自改进？ | [世界模型、仿真世界与策略](embodied-world-models.qmd) |
 | 怎样证明收益来自改进机制？ | [证据与评测](embodied-evaluation.qmd) |

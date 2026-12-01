@@ -45,6 +45,8 @@ RoboEvo²、AdaRSI、ESI、EmbodiRSI 都把高层组织与低层执行连接起�
 
 [进入：Harness × Policy](embodied-harness-policy.qmd)
 
+**单篇深入：** [RoboEvo² 论文精读](roboevo2.qmd)于 2026-12-01 结合阅读笔记与原文更新，包含 P2H / H2P、CPD 数学解释、实验口径和教学示例。
+
 ### 3. 工具、记忆与改进器演化
 
 **核心问题：哪些经验能够帮助系统更快找到下一次修复？**
