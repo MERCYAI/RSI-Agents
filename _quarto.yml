@@ -23,32 +23,51 @@ book:
     type: overlay
   sidebar:
     style: docked
-    collapse-level: 2
+    collapse-level: 1
     title: "RSI Agents"
   chapters:
-    - index.qmd
-    - part: "综述精读"
+    - href: index.qmd
+      text: "首页"
+    - part: "基础框架"
       chapters:
-        - 01-introduction.qmd
-        - 02-foundations.qmd
-        - 03-harness.qmd
-        - 04-data.qmd
-        - 05-trainer.qmd
-        - 06-co-improvement.qmd
-        - 07-open-problems.qmd
-        - 08-conclusion.qmd
-    - part: "具身 RSI 专题"
+        - href: 01-introduction.qmd
+          text: "引言"
+        - href: 02-foundations.qmd
+          text: "定义、分级与框架"
+        - href: 03-harness.qmd
+          text: "框架自改进"
+        - href: 04-data.qmd
+          text: "数据系统自改进"
+        - href: 05-trainer.qmd
+          text: "训练器自改进"
+        - href: 06-co-improvement.qmd
+          text: "多组件协同"
+        - href: 07-open-problems.qmd
+          text: "开放问题"
+        - href: 08-conclusion.qmd
+          text: "综述结论"
+    - part: "具身研究"
       chapters:
-        - embodied-overview.qmd
-        - embodied-foundations.qmd
-        - embodied-harness-policy.qmd
-        - roboevo2.qmd
-        - embodied-improvers.qmd
-        - embodied-world-models.qmd
-        - embodied-evaluation.qmd
-        - embodied-roadmap.qmd
-    - glossary.qmd
-    - resources.qmd
+        - href: embodied-overview.qmd
+          text: "路线总览与论文索引"
+        - href: embodied-foundations.qmd
+          text: "四类先修方法"
+        - href: embodied-harness-policy.qmd
+          text: "框架与策略共改进"
+        - href: embodied-improvers.qmd
+          text: "改进器、课程与恢复"
+        - href: embodied-world-models.qmd
+          text: "世界模型与策略"
+        - href: roboevo2.qmd
+          text: "论文精读 · RoboEvo²"
+    - part: "研究实践"
+      chapters:
+        - href: embodied-evaluation.qmd
+          text: "证据与实验设计"
+        - href: embodied-roadmap.qmd
+          text: "选题与实践路线"
+        - glossary.qmd
+        - resources.qmd
   page-footer:
     left: "中文学习笔记 · 原论文及图示版权归原作者"
     right:
