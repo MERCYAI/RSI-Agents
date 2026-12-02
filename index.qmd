@@ -47,6 +47,8 @@ toc: false
 [查看研究路线](embodied-overview.qmd)
 
 [精读 RoboEvo²](roboevo2.qmd){.home-secondary-link}
+
+[精读 Real2Worlds2Real](real2worlds2real.qmd){.home-secondary-link}
 :::
 :::
 

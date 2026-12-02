@@ -60,6 +60,8 @@ book:
           text: "世界模型与策略"
         - href: roboevo2.qmd
           text: "论文精读 · RoboEvo²"
+        - href: real2worlds2real.qmd
+          text: "论文精读 · Real2Worlds2Real"
     - part: "研究实践"
       chapters:
         - href: embodied-evaluation.qmd

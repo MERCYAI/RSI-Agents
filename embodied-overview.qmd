@@ -71,6 +71,8 @@ VLAW 用世界模型提供补充训练经验；World-VLA-Loop 在视频世界模
 
 [进入：世界模型与仿真数据](embodied-world-models.qmd)
 
+**单篇深入：** [Real2Worlds2Real 论文精读](real2worlds2real.qmd)以阅读笔记为主，串联世界构建、策略开发、技能复用与螺母示例，并附 [DAgger 补充知识](real2worlds2real.qmd#dagger)。
+
 ### 6. 运行时监督与恢复
 
 **核心问题：什么时候接管，怎样恢复，何时交回策略？**
