@@ -1,6 +1,7 @@
 /*-- scss:rules --*/
-.rsi-diagram { max-width: 100%; overflow-x: auto; padding: .5rem 0; }
-.rsi-diagram svg.mermaid-js { min-width: 560px; }
+.rsi-diagram { max-width: 100%; overflow-x: auto; padding: .5rem 0; overscroll-behavior-x: contain; }
+.rsi-diagram .cell-output-display { overflow: visible; }
+.rsi-diagram svg.mermaid-js { min-width: 560px; display: block; margin-inline: auto; }
 .rsi-diagram .nodeLabel { color: var(--rsi-ink) !important; }
 .rsi-diagram .node rect { fill: var(--rsi-teal-soft) !important; stroke: var(--rsi-muted) !important; }
 .rsi-diagram-hint { display: none; color: var(--rsi-muted); font-size: .85rem; }

@@ -48,29 +48,9 @@ $$H_r=(L_r,M_r,\rho_r),\qquad \pi_{\theta_r}.$$
 | $\pi_{\theta_r}$ | 当前 VLA / WAM 策略 | 独立执行，也作为 Agent 可调用的运动能力 |
 | $\mathcal D_0$ | 初始演示集 | 初始化策略；也为 Code+ICL 提供已有演示 |
 
-::: {.rsi-diagram}
-
-```{mermaid}
-flowchart TB
-  accTitle: RoboEvo2 的双向协同进化
-  accDescr: 当前策略产生失败，P2H搜索修复并更新技能记忆路由，成功轨迹和同状态配对进入H2P，再评估并保留下一轮系统。
-  A[当前策略执行] --> B[验证成功与失败]
-  B --> C[P2H：三路径修复]
-  C --> H[技能、记忆、路由]
-  C --> D[成功轨迹与匹配偏好对]
-  B --> D
-  D --> E[H2P：训练策略]
-  H --> V[开发集评估与版本选择]
-  E --> V
-  V --> A
-  V --> C
+```{=html}
+{{< include includes/roboevo2-cycle.html >}}
 ```
-
-:::
-
-::: {.rsi-diagram-hint}
-手机可左右滑动查看完整流程图。
-:::
 
 这是依据原文重构的解释图。每轮依次执行 **策略 rollout → P2H 修复与整合 → H2P 训练 → 评估与选择**。候选版本与旧版本在匹配的开发任务、初始状态和预算下比较，通过选择后才进入下一轮；单次修复成功不等于它已经被系统永久接受。[原文 §3.1](https://arxiv.org/html/2611.34675v1#S3.SS1)
 
@@ -200,13 +180,14 @@ $$
 
 $$
 \begin{aligned}
-\mathcal L_{\mathrm{update}}
-&=\mathcal L_{\mathrm{sup}}+\lambda_{\mathrm{pref}}\mathcal L_{\mathrm{CPD}},\\
-\mathcal L_{\mathrm{CPD}}
-&=\mathcal L_{\mathrm{gap}}+\lambda_{\mathrm{prox}}\mathcal L_{\mathrm{prox}},\\
-\mathcal L_{\mathrm{total}}
-&=\mathcal L_{\mathrm{update}}
-+\frac{\lambda_{\mathrm{EWC}}}{2}\sum_i F_{r,i}(\theta_i-\bar\theta_{r,i})^2.
+&\mathcal L_{\mathrm{update}}
+=\mathcal L_{\mathrm{sup}}+\lambda_{\mathrm{pref}}\mathcal L_{\mathrm{CPD}},\\
+&\mathcal L_{\mathrm{CPD}}
+=\mathcal L_{\mathrm{gap}}+\lambda_{\mathrm{prox}}\mathcal L_{\mathrm{prox}},\\
+&\mathcal L_{\mathrm{total}}
+=\mathcal L_{\mathrm{update}}\\
+&\quad +\frac{\lambda_{\mathrm{EWC}}}{2}
+\sum_i F_{r,i}(\theta_i-\bar\theta_{r,i})^2.
 \end{aligned}
 $$
 

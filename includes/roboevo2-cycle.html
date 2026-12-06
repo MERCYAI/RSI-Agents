@@ -1,0 +1,37 @@
+<figure class="rsi-cycle" aria-labelledby="roboevo-cycle-title">
+  <figcaption id="roboevo-cycle-title">一轮演化：先修复框架，再训练策略</figcaption>
+  <div class="rsi-cycle-start">
+    <strong>当前策略执行与结果验证</strong>
+    <span>保存成功轨迹，记录失败状态与任务条件。</span>
+  </div>
+  <div class="rsi-cycle-arrow" aria-hidden="true">↓</div>
+  <div class="rsi-cycle-phases">
+    <section class="rsi-cycle-stage" aria-labelledby="roboevo-cycle-p2h">
+      <h3 id="roboevo-cycle-p2h">P2H · 修复与整合</h3>
+      <p class="rsi-cycle-status">策略参数冻结</p>
+      <ol>
+        <li>针对失败，沿 Code、Code+ICL、Code+Policy 三条路径搜索修复。</li>
+        <li>验证任务成功，在合格候选中按平滑度择优。</li>
+        <li>检查兼容性，整合技能、记忆与路由的修改。</li>
+      </ol>
+      <p class="rsi-cycle-output"><strong>保留：</strong>候选 harness 与验证过的修复轨迹。</p>
+    </section>
+    <div class="rsi-cycle-transfer" aria-hidden="true"><span>→</span></div>
+    <section class="rsi-cycle-stage" aria-labelledby="roboevo-cycle-h2p">
+      <h3 id="roboevo-cycle-h2p">H2P · 数据与训练</h3>
+      <p class="rsi-cycle-status">更新策略参数</p>
+      <ol>
+        <li>自身成功轨迹和成功修复进入监督池。</li>
+        <li>状态与条件匹配的失败—修正对进入偏好池。</li>
+        <li>结合监督、CPD 与 EWC 训练候选策略。</li>
+      </ol>
+      <p class="rsi-cycle-output"><strong>保留：</strong>候选策略与累积训练数据。</p>
+    </section>
+  </div>
+  <div class="rsi-cycle-arrow" aria-hidden="true">↓</div>
+  <div class="rsi-cycle-end">
+    <strong>开发集评估与版本选择</strong>
+    <span>在匹配条件与预算下比较候选版本和旧版本，再选择下一轮系统。</span>
+  </div>
+  <p class="rsi-cycle-return"><span aria-hidden="true">↻</span> 下一轮：策略重新执行，已保留的技能与经验继续参与修复。</p>
+</figure>
