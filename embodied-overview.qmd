@@ -51,7 +51,7 @@ RoboEvo²、AdaRSI、ESI、EmbodiRSI 都把高层组织与低层执行连接起�
 
 **核心问题：哪些经验能够帮助系统更快找到下一次修复？**
 
-EmbodiedRSI 关注假设与实验，PhysEvo 关注工具和软件，Embodied-Harness 与 LoopROS 涉及持久软件资产。值得比较的是“记住一个成功动作”和“记住如何诊断一类失败”的不同作用。前者直接帮助执行，后者可能帮助改进流程。
+EmbodiedRSI 关注假设与实验，PhysEvo 关注工具和软件，[Embodied-Harness](embodied-harness.qmd) 与 LoopROS 涉及持久软件资产。值得比较的是“记住一个成功动作”和“记住如何诊断一类失败”的不同作用。前者直接帮助执行，后者可能帮助改进流程。
 
 [进入：改进器、工具与记忆](embodied-improvers.qmd)
 

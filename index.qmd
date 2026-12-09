@@ -49,6 +49,8 @@ toc: false
 [精读 RoboEvo²](roboevo2.qmd){.home-secondary-link}
 
 [精读 Real2Worlds2Real](real2worlds2real.qmd){.home-secondary-link}
+
+[精读 Embodied-Harness](embodied-harness.qmd){.home-secondary-link}
 :::
 :::
 

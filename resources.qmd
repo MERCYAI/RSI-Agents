@@ -46,6 +46,8 @@ Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、
 
 **单篇更新：2026-12-02**，以提供的 `Real2Worlds2Real_梳理.md` 为主，结合本地 v1 PDF 与 [v2 原文](https://arxiv.org/html/2611.31098v2)，新增 [Real2Worlds2Real 精读](real2worlds2real.qmd)。第六节保留螺母教学推演，第七节完整保留笔记中的 **DAgger 知识补充**，其算法依据另引 [Ross 等，AISTATS 2011](https://proceedings.mlr.press/v15/ross11a.html)。本次同步更新该论文条目，不表示其余论文均已重新调研。
 
+**单篇更新：2026-12-09**，以提供的 `Embodied-Harness_梳理.md` 为主，对照本地 v2 PDF 与 [arXiv v2 原文](https://arxiv.org/html/2611.27689v2)，新增 [Embodied-Harness 精读](embodied-harness.qmd)。保留摘要、引言、相关工作、方法、实验与杯子抓取教学示例；示例属于笔记中的辅助推演。论文已包含在原有 19 篇目录内，本次将该条目连接到完整精读，不表示其余文献已重新调研。
+
 方法事实优先依据论文原文的方法、实验与局限章节；发表状态对照正式论文集或期刊页面；代码状态依据作者链接的仓库与说明。各篇入口与版本见[工作导航](embodied-overview.qmd)，详细来源链接紧随对应结论。没有运行外部论文代码或独立复现实验，代码仓库存在也不等于完整管线已发布。
 
 本专题由 AI 辅助检索、核对与编写。正文以“阅读分析”“本文建议”等方式区分综合解读与原论文发现；[研究方向](embodied-roadmap.qmd)属于待验证方案，未宣称新颖性已经得到查重确认。近期预印本可能修订，复现时应记录确切版本、代码提交和基准协议。
@@ -61,6 +63,7 @@ Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、
 | EmbodiedRSI | 执行基础模型冻结，PPO 记忆管理器仍有训练；实机底座预先适配 | [改进器章节](embodied-improvers.qmd) |
 | EmbodiRSI | 训练期恢复使用仿真特权信息，最终自主执行另行解释 | [策略章节](embodied-harness-policy.qmd) |
 | Real2Worlds2Real | 可执行仿真世界与流程技能；区分数字孪生比较、世界多样性与技能复用实验 | [完整精读](real2worlds2real.qmd) · [DAgger 补充](real2worlds2real.qmd#dagger) |
+| Embodied-Harness | Actor / Reflector 权重冻结，跨轮更新操作指导与经验；RMBench 考察单回合内记忆，实机 96.7% 对应 29/30 | [完整精读](embodied-harness.qmd) |
 | LoopROS | 采用 Preprints.org v2；不沿用搜索可能返回的旧版标题或分数 | [改进器章节](embodied-improvers.qmd) |
 
 专题中的成功率不跨不同基准、子集、重试、接管或反馈权限直接排序。实验建议强调独立测试、预算匹配和知识继承对照，详见[证据与评测](embodied-evaluation.qmd)。

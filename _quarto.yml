@@ -62,6 +62,8 @@ book:
           text: "论文精读 · RoboEvo²"
         - href: real2worlds2real.qmd
           text: "论文精读 · Real2Worlds2Real"
+        - href: embodied-harness.qmd
+          text: "论文精读 · Embodied-Harness"
     - part: "研究实践"
       chapters:
         - href: embodied-evaluation.qmd
