@@ -19,10 +19,283 @@
       </select>
     </div>
     <button type="button" data-catalog-clear>清除筛选</button>
+    <label class="embodied-catalog-recent"><input type="checkbox" value="2026-12-12" data-catalog-recent aria-controls="embodied-paper-grid"> 只看本次新增的 16 篇</label>
   </form>
-  <p class="embodied-catalog-hint" data-catalog-static>以下列出全部 19 篇工作；每项均可直接进入章节或原文。</p>
-  <p class="embodied-catalog-count" data-catalog-count role="status" aria-live="polite" aria-atomic="true">共 19 篇</p>
+  <p class="embodied-catalog-hint" data-catalog-static>最前面 16 篇为本次新增。展开卡片即可查看研究方法与证据。</p>
+  <p class="embodied-catalog-count" data-catalog-count role="status" aria-live="polite" aria-atomic="true">共 35 篇</p>
   <div class="embodied-catalog-grid" id="embodied-paper-grid" role="list">
+    <article id="paper-coevodagger" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="policy recovery improver" data-search="DAgger 教师 学生 接管 交回 恢复 快照 VLA 2612.13474v1" role="listitem" aria-labelledby="embodied-paper-20">
+      <h3 id="embodied-paper-20" title="CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation">CoEvoDAgger</h3>
+      <p class="embodied-paper-meta">2026-12-08 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">监督与恢复</span><span class="embodied-paper-tag">改进器与工具</span></div>
+      <p class="embodied-paper-summary"><strong>学生与纠错教师一起改进</strong>教师从同一仿真快照比较修复分支，把成功条件写进技能库，修好局部错误后把控制权交还学生。</p>
+      <p class="embodied-paper-boundary">教师的纠错率和学生独立执行的成功率分开统计。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>教师尝试不同修复，允许回滚。完整轨迹还要在不回滚的条件下重放验证，合格轨迹用于更新 π0.5 学生。</p>
+        <p>RoboCasa365 的 8 个目标任务各测 50 次同分布和 50 次分布外场景。两轮后，学生独立执行的分布外成功率达 45.3%，提高 10.8 个百分点。另 4 个迁移任务上，持续更新的热启动教师纠错率为 79.2%。</p>
+        <p class="embodied-paper-source">Hangtian Hu 等 · <cite lang="en">CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.13474v1" rel="noopener" aria-label="阅读 CoEvoDAgger 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.13474v1#S4.SS2" rel="noopener" aria-label="查看 CoEvoDAgger 的§IV · 表 II、IV">§IV · 表 II、IV</a>
+      </div>
+    </article>
+    <article id="paper-sted" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="policy improver" data-search="MCTS RoboTwin EB-Habitat 搜索 蒸馏 价值 同状态 2612.12927v1" role="listitem" aria-labelledby="embodied-paper-21">
+      <h3 id="embodied-paper-21" title="Structured Experience Distillation for VLA Self-Improvement">StED</h3>
+      <p class="embodied-paper-meta">2026-12-08 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">改进器与工具</span></div>
+      <p class="embodied-paper-summary"><strong>用搜索结果训练下一轮搜索</strong>在同一状态试多种动作，按搜索回传的价值蒸馏成功路径，同时训练下一轮用来筛选分支的 Q 评估器。</p>
+      <p class="embodied-paper-boundary">实机评测直接运行策略，两组都使用了真机示范做适配。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>新一轮由更新后的 VLA 提议动作，评估器用以往分支的成败引导蒙特卡洛树搜索。连续控制中，本轮未解出的场景可以复用旧解。</p>
+        <p>AgileX PiPER-X 双臂实机共 6 个任务，每项 30 次。两组用相同的 463 条遥操作示范适配，基线完成 69/180，StED 完成 104/180。搜索利用了仿真器的状态恢复能力。</p>
+        <p class="embodied-paper-source">Yuchen Yang 等 · <cite lang="en">Structured Experience Distillation for VLA Self-Improvement</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.12927v1" rel="noopener" aria-label="阅读 StED 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.12927v1#S5.T4" rel="noopener" aria-label="查看 StED 的表 4 · 附录 F">表 4 · 附录 F</a>
+      </div>
+    </article>
+    <article id="paper-kinex" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver recovery" data-search="ROS 2 Code-as-Skill Code-as-Policy 框架 跨模型 代码技能 2612.12448v1" role="listitem" aria-labelledby="embodied-paper-22">
+      <h3 id="embodied-paper-22" title="Kinex: One Self-Improving Agent for Every Robot">Kinex</h3>
+      <p class="embodied-paper-meta">2026-12-08 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">监督与恢复</span></div>
+      <p class="embodied-paper-summary"><strong>把练习结果交给另一套模型</strong>一条路径把单任务流程写成独立程序，另一条把跨任务经验整理成 Python 工具和技能说明。</p>
+      <p class="embodied-paper-boundary">跨模型复用实验在 RoboCasa 仿真中完成。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>Code-as-Policy 部署时直接执行程序。Code-as-Skill 则让模型按需调用共享技能。在预训练任务上练习 10 轮后，把每版技能库交给没有练习历史的新智能体。</p>
+        <p>在 50 个目标任务和每任务 2 个未见种子上，每版测试 100 回合。用同一评测模型，空库成功率为 41%，第 10 版为 82%。实验支持技能库可迁移，改写技能的方法是否也变强仍需单独检验。</p>
+        <p class="embodied-paper-source">Chenxiao Gao 等 · <cite lang="en">Kinex: One Self-Improving Agent for Every Robot</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.12448v1" rel="noopener" aria-label="阅读 Kinex 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.12448v1#S5.F8" rel="noopener" aria-label="查看 Kinex 的§5.2 · 图 8">§5.2 · 图 8</a>
+      </div>
+    </article>
+    <article id="paper-r2si" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver recovery" data-search="R2SI 跨任务 泛化 失败恢复 任务回退 2612.11024v1" role="listitem" aria-labelledby="embodied-paper-23">
+      <h3 id="embodied-paper-23" title="R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents">R²SI</h3>
+      <p class="embodied-paper-meta">2026-12-07 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">监督与恢复</span></div>
+      <p class="embodied-paper-summary"><strong>区分一次性程序与共享工具</strong>推理模型和策略均冻结。每次清空临时程序，跨任务保存通过比较的指令、Python 工具和执行设置。</p>
+      <p class="embodied-paper-boundary">未参与选版的任务仍可使用不同指令的参考图像。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>修订智能体利用成功和失败记录提出修改。在相同初始条件下，既看修复目标，也检查其他任务是否退步。例如把「先确认抓稳再搬运」写成依据实际夹爪状态触发的规则。</p>
+        <p>RoboDojo 中，8 个 Open 任务不参与反思、修改或选版，最终系统在这组任务上成功率为 60%。另在 RoboCasa365 的 10 项任务中，统一适配接口并关闭检索与策略调用后，初版和终版成功率为 62% 和 72%，开抽屉任务出现回退。</p>
+        <p class="embodied-paper-source">Honglin Zhang 等 · <cite lang="en">R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.11024v1" rel="noopener" aria-label="阅读 R²SI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.11024v1#S5.SS3" rel="noopener" aria-label="查看 R²SI 的§5.3–5.5">§5.3–5.5</a>
+      </div>
+    </article>
+    <article id="paper-neurobot" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="foundation curriculum policy" data-search="ManiSkill RoboTwin 自主练习 任务发现 验证 VLA 2612.10197v1" role="listitem" aria-labelledby="embodied-paper-24">
+      <h3 id="embodied-paper-24" title="NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop">NeuRobot</h3>
+      <p class="embodied-paper-meta">2026-12-07 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">基础范式</span><span class="embodied-paper-tag">任务课程</span><span class="embodied-paper-tag">策略学习</span></div>
+      <p class="embodied-paper-summary"><strong>机器人自己出题和验收</strong>同一个冻结的视觉语言模型观察场景、提出可执行任务，并对每次执行核验两次。判断不一致的轨迹不参与训练。</p>
+      <p class="embodied-paper-boundary">更新的是动作策略，出题与验收模型保持冻结。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>在仿真中把一致的判断作为强化学习反馈。在真机上筛选通过验证的成功示范，再微调 π0.5。训练时的自动核验和最后由人判断任务是否完成分开进行。</p>
+        <p>Piper 真机覆盖 8 项任务，任务等权平均成功率从 55.32% 增至 74.42%，提高 19.10 个百分点。各任务试验次数不同，直接合并回合会改变权重。</p>
+        <p class="embodied-paper-source">Huaiyuan Xu 等 · <cite lang="en">NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.10197v1" rel="noopener" aria-label="阅读 NeuRobot 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.10197v1#S4.T3" rel="noopener" aria-label="查看 NeuRobot 的表 3 · 附录 C">表 3 · 附录 C</a>
+      </div>
+    </article>
+    <article id="paper-gated-rsi" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="policy improver" data-search="LIBERO Goal Spatial BC 训练器 门控 程序适应 选版 VLA 2611.36868v2" role="listitem" aria-labelledby="embodied-paper-25">
+      <h3 id="embodied-paper-25" title="Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation">Gated RSI</h3>
+      <p class="embodied-paper-meta">2026-12-05 · v2 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">改进器与工具</span></div>
+      <p class="embodied-paper-summary"><strong>把训练程序也纳入选版</strong>语言模型读取历史记录，提出训练配置。父代与候选在每轮重抽的相同初态上验证，达到门槛才保留新策略和训练程序。</p>
+      <p class="embodied-paper-boundary">程序自适应组每轮试两个候选，固定组只试一个。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>保留下来的 OpenVLA-OFT 7B 采集下一轮数据。以行为克隆为起点，提案可以修改采样、学习率，甚至切换到 GRPO。拒绝一次退步与找到更好的训练方案是两种不同收益。</p>
+        <p>在 LIBERO-Spatial 上跑 6 轮、4 个种子。相对带相同门控的固定程序，在 1,000 个新采样摆位上提高 3.60 个百分点，在官方摆位上提高 0.53 个百分点，后者的 95% 置信区间包含零。</p>
+        <p class="embodied-paper-source">Zeyu Wang 等 · <cite lang="en">Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2611.36868v2" rel="noopener" aria-label="阅读 Gated RSI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2611.36868v2#S6.SS1" rel="noopener" aria-label="查看 Gated RSI 的§6.1 · 表 1">§6.1 · 表 1</a>
+      </div>
+    </article>
+    <article id="paper-embrsi-bench" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="evaluation improver" data-search="PRISM RSI PGR 前置条件 预算 迁移 遗忘 评测 2612.08379v1" role="listitem" aria-labelledby="embodied-paper-26">
+      <h3 id="embodied-paper-26" title="What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents">EmbRSI-Bench / PRISM-RSI</h3>
+      <p class="embodied-paper-meta">2026-12-04 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">定义与评测</span><span class="embodied-paper-tag">改进器与工具</span></div>
+      <p class="embodied-paper-summary"><strong>把当前计划修复和跨轮学习拆开</strong>用同一份原始计划做配对比较，分别考察补齐前置条件、修改执行规则和修改未来的修复方法。</p>
+      <p class="embodied-paper-boundary">评测环境是可回放的符号任务，计划修复本身就能带来大幅提高。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>PRISM-RSI 在预算内决定何时付费诊断及保留修改。对照方法 PGR 使用符号检查补齐缺失的前置条件和任务目标，无须额外调用模型。</p>
+        <p>15 个模型检查点各对应 360 份留出计划。仅加 PGR，目标达成且无动作被拒的计划就从 225/5,400 增至 1,036/5,400。改进器迁移对照中，供体仍保留初始改进器，无法识别新旧改进器的差异。</p>
+        <p class="embodied-paper-source">Hanbo Ma 等 · <cite lang="en">What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.08379v1" rel="noopener" aria-label="阅读 EmbRSI-Bench / PRISM-RSI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.08379v1#S5.SS3" rel="noopener" aria-label="查看 EmbRSI-Bench / PRISM-RSI 的§5 · 表 3、4">§5 · 表 3、4</a>
+      </div>
+    </article>
+    <article id="paper-robot-evidence" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="evaluation foundation" data-search="survey 机器人实验 评测标准 证据 预算 配对 独立重复 2612.06775v1" role="listitem" aria-labelledby="embodied-paper-27">
+      <h3 id="embodied-paper-27" title="Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show">具身 RSI 实验证据综述</h3>
+      <p class="embodied-paper-meta">2026-12-04 · v1 · 综述预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">定义与评测</span><span class="embodied-paper-tag">基础范式</span></div>
+      <p class="embodied-paper-summary"><strong>怎样证明改进器变得更好</strong>从相同学习起点出发，让新旧改进流程在同等预算下各自学习，再在未参与修订的场景检验产出的策略。</p>
+      <p class="embodied-paper-boundary">这是一篇证据综述，配对实验属于作者提出的评测设计。</p>
+      <details class="embodied-paper-notes">
+        <summary>评测设计与对照</summary>
+        <p>分别记录重置、人力、机器人时间、旧任务回退，以及发现新流程的成本。多测同一版策略能更精确估计其成功率，评估改进流程还需要独立重复整次学习。</p>
+        <p>适合与 Grounded RSI 配读。可用同预算重试、继承相同技能但冻结修订规则、两种流程回放相同日志等对照，区分既有技能、更多交互和学习程序变化各自的贡献。</p>
+        <p class="embodied-paper-source">Zhaoqing He 等 · <cite lang="en">Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.06775v1" rel="noopener" aria-label="阅读 具身 RSI 实验证据综述 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.06775v1#S7.SS2" rel="noopener" aria-label="查看 具身 RSI 实验证据综述 的§VII · 表 II、式 4">§VII · 表 II、式 4</a>
+      </div>
+    </article>
+    <article id="paper-trajectory-diagnosis" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver evaluation" data-search="Evidence Grounded Trajectory Diagnosis 失败归因 证据 诊断 2612.05648v1" role="listitem" aria-labelledby="embodied-paper-28">
+      <h3 id="embodied-paper-28" title="Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement">轨迹证据诊断</h3>
+      <p class="embodied-paper-meta">2026-12-03 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">定义与评测</span></div>
+      <p class="embodied-paper-summary"><strong>先还原事件，再判断原因</strong>按时间重建动作和物体变化，再对照规划决策检验原因，最后回看原始记录，删去缺少证据的断言。</p>
+      <p class="embodied-paper-boundary">评测对象是诊断报告，后续机器人任务成功率仍待验证。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>例如，画面中物体滑动可以直接记录，规划器是否已经察觉则要查其输入和决策。作者在人工指导下开发流程，评测前固定流程，所有方法读取相同图像和执行记录。</p>
+        <p>RoboCasa365 的 44 个任务共 193 条失败轨迹。匿名模型评审、任务等权下，主要过程和局部变化覆盖率分别为 94.52% 和 88.05%。加入末轮复核后，含无依据断言的报告从 8 份降到 3 份。</p>
+        <p class="embodied-paper-source">Sida He 等 · <cite lang="en">Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2612.05648v1" rel="noopener" aria-label="阅读 轨迹证据诊断 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2612.05648v1#S4.T5" rel="noopener" aria-label="查看 轨迹证据诊断 的§4 · 表 2、5">§4 · 表 2、5</a>
+      </div>
+    </article>
+    <article id="paper-grounded-rsi" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver evaluation" data-search="How Far Can a Robot Agent Recursively Improve Its Own Harness 提案器 执行器 六轴臂 留出 2611.39595v2" role="listitem" aria-labelledby="embodied-paper-29">
+      <h3 id="embodied-paper-29" title="Grounded Recursive Self-Improvement of Robot Agents">Grounded RSI</h3>
+      <p class="embodied-paper-meta">2026-12-02 · v2 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">定义与评测</span></div>
+      <p class="embodied-paper-summary"><strong>直接检验改写提案器有没有用</strong>冻结语言模型和仿真机械臂配置。内层修订执行规则和实测事实，外层改写负责提出这些修订的方法。</p>
+      <p class="embodied-paper-boundary">每组只有 3 次独立搜索，运行层面的优势未确证，安全标准也未通过。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>在 99 个留出回合上，改进后的框架比初版多通过 18–42 个。主要收益来自合并工具调用，节省有限的模型请求。</p>
+        <p>把新旧提案方法放回相同起点和预算，各自独立搜索 3 次，每次两代。新版 3 次、旧版 1 次找到更好的框架。按搜索运行做单侧置换检验，p = 0.10。两次不安全接触也限制了结论。</p>
+        <p class="embodied-paper-source">Zhanjiang Yang、Xinan Xu · <cite lang="en">Grounded Recursive Self-Improvement of Robot Agents</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2611.39595v2" rel="noopener" aria-label="阅读 Grounded RSI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2611.39595v2#S8.SS4" rel="noopener" aria-label="查看 Grounded RSI 的§8.4 · 表 5">§8.4 · 表 5</a>
+      </div>
+    </article>
+    <article id="paper-zetta-rsr" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="policy world recovery" data-search="Real Sim Real 现实 仿真 现实 接管 转交 技能接口 纠正数据 2611.41455v2" role="listitem" aria-labelledby="embodied-paper-30">
+      <h3 id="embodied-paper-30" title="Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection">Zetta-RSR</h3>
+      <p class="embodied-paper-meta">2026-12-01 · v2 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">世界模型与仿真</span><span class="embodied-paper-tag">监督与恢复</span></div>
+      <p class="embodied-paper-summary"><strong>让接管条件跟着策略一起变</strong>在仿真里找出当前策略会在哪些状态失手，用这些条件触发真机接管，验证纠正轨迹后再训练 VLA。</p>
+      <p class="embodied-paper-boundary">系统成功率包含外部辅助，应同时看接管率和关闭辅助后的表现。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>每轮更新后重新探索技能的进入、退出与恢复条件。例如只有在上一步已经建立合适抓取时，才把搬运动作交回策略。</p>
+        <p>ARX Lift 上 5 个任务，π0.5 经 3 轮更新，系统在分布外条件下的任务平均成功率由 15.2% 升至 66.8%，接管率由 54.1% 降至 21.5%。另一次蒸馏消融关闭外部判定和恢复后，分布外成功率为 64.4%。</p>
+        <p class="embodied-paper-source">Yikai Zheng 等 · <cite lang="en">Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2611.41455v2" rel="noopener" aria-label="阅读 Zetta-RSR 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2611.41455v2#S4.F4" rel="noopener" aria-label="查看 Zetta-RSR 的图 4 · 表 2">图 4 · 表 2</a>
+      </div>
+    </article>
+    <article id="paper-wb-rsi" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="world improver recovery" data-search="人形 全身操作 主动感知 记忆 世界模型 机器人 Unitree 2611.41697v1" role="listitem" aria-labelledby="embodied-paper-31">
+      <h3 id="embodied-paper-31" title="WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception">WB-RSI</h3>
+      <p class="embodied-paper-meta">2026-11-30 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">世界模型与仿真</span><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">监督与恢复</span></div>
+      <p class="embodied-paper-summary"><strong>人形机器人先观察再行动</strong>主动调整身体和视角，借助世界模型预测候选动作的后果，跨轮保留验证过的技能、恢复经验和失败预防规则。</p>
+      <p class="embodied-paper-boundary">模型权重冻结。十轮演化消融和 G1 真机评测是两组实验。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>世界模型负责局部动作选择，长期记忆决定哪些程序可以直接复用。遇到视野外的目标，系统先主动获取观测，再核对接触条件。</p>
+        <p>仿真搬箱 10 轮后，各配置用 30 个留出布局评测。完整系统、冻结记忆、去掉世界模型规划分别成功 30、28、27 次。另在 Unitree G1 真机的 5 个任务各测 20 次，合计成功 90/100。</p>
+        <p class="embodied-paper-source">Yutian Zhang 等 · <cite lang="en">WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2611.41697v1" rel="noopener" aria-label="阅读 WB-RSI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2611.41697v1#S4.SS2" rel="noopener" aria-label="查看 WB-RSI 的§4 · 表 1、6">§4 · 表 1、6</a>
+      </div>
+    </article>
+    <article id="paper-hardware-rsi" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver world" data-search="HardwareRSI-Bench 硬件 传感器 夹爪 MuJoCo robosuite 仿真 2611.39816v1" role="listitem" aria-labelledby="embodied-paper-32">
+      <h3 id="embodied-paper-32" title="Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware">HardwareRSI</h3>
+      <p class="embodied-paper-meta">2026-11-29 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">世界模型与仿真</span></div>
+      <p class="embodied-paper-summary"><strong>当瓶颈出在机器人硬件上</strong>结合操作结果与感知反馈选择修改控制程序或硬件设计，再用新设计产生的反馈指导下一轮调整。</p>
+      <p class="embodied-paper-boundary">33/36 是仿真任务在尝试预算内至少成功一次的覆盖数。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>在可重设机器人结构与传感器的仿真环境里，系统可以保留上一版设计并再次调整。比较时要记录每项任务的尝试次数，也要检查同一个设计能否解决一组相关任务。</p>
+        <p>Franka Panda 仿真覆盖 8 类 36 项任务，每项最多 30 次。原配置完成 3 项，改造后另外完成 30 项。实体实验单独展示 AgileX NERO 使用夹爪套筒提箱的案例。</p>
+        <p class="embodied-paper-source">Yida Yang 等 · <cite lang="en">Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2611.39816v1" rel="noopener" aria-label="阅读 HardwareRSI 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2611.39816v1#S4.T1" rel="noopener" aria-label="查看 HardwareRSI 的§IV · 表 I">§IV · 表 I</a>
+      </div>
+    </article>
+    <article id="paper-tinyastral" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="policy improver" data-search="蒸馏 小模型 教师 学生 Harness 技能 2610.41216v2" role="listitem" aria-labelledby="embodied-paper-33">
+      <h3 id="embodied-paper-33" title="TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents">TinyAstral</h3>
+      <p class="embodied-paper-meta">2026-11-12 · v2 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">改进器与工具</span></div>
+      <p class="embodied-paper-summary"><strong>把大模型的框架经验交给小模型</strong>先冻结教师，按配对测试结果修订工具、反馈和恢复逻辑，再固定框架，用教师轨迹蒸馏 4B 学生。</p>
+      <p class="embodied-paper-boundary">各版学生从同一起点分别训练，部署时仍使用相应框架。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>对照同一框架内训练前后的学生，可以把学生蒸馏的作用与工具、提示和恢复逻辑的变化分开看。</p>
+        <p>在相同的 500 个 RoboTwin 仿真回合上，教师从初版框架的 33.4% 提高到终版的 63.6%。固定终版框架，未蒸馏的 4B 模型为 41.2%，蒸馏后为 62.8%。</p>
+        <p class="embodied-paper-source">Kehong Gong 等 · <cite lang="en">TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2610.41216v2" rel="noopener" aria-label="阅读 TinyAstral 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2610.41216v2#S4.T1" rel="noopener" aria-label="查看 TinyAstral 的§4.2 · 表 1">§4.2 · 表 1</a>
+      </div>
+    </article>
+    <article id="paper-robocoach" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="world policy curriculum" data-search="CoachWorld RIDI 失败诊断 任务选择 世界模型 采集 技能专家 2609.39685v1" role="listitem" aria-labelledby="embodied-paper-34">
+      <h3 id="embodied-paper-34" title="RoboCoach: World Models as Active Coaches for Compositional Robot Skills">RoboCoach</h3>
+      <p class="embodied-paper-meta">2026-09-30 · v1 · 预印本</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">世界模型与仿真</span><span class="embodied-paper-tag">策略学习</span><span class="embodied-paper-tag">任务课程</span></div>
+      <p class="embodied-paper-summary"><strong>用世界模型决定下一批示范采什么</strong>在预测视频里定位最先失败的子任务，据此选择要补采的示范和要更新的技能专家。</p>
+      <p class="embodied-paper-boundary">真机对照同时改变了数据选择和参数更新位置，拆分因素要看仿真消融。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>冻结 VLA 主干，只训练 LoRA 适配器。每轮在世界模型里推演，用进度判定器记录卡住的子任务，再分配示范预算给相关专家。</p>
+        <p>两台真机平台各补充 150 条子任务示范。Franka 与 AgileX 的整任务平均成功率分别达到 75.0% 和 83.8%，均匀采集并更新共享适配器的对照为 30.0% 和 47.5%。在 RoboTwin 仿真中，定向采集但仍更新共享适配器反而下降 4.8 个百分点。</p>
+        <p class="embodied-paper-source">Jiajun Liu 等 · <cite lang="en">RoboCoach: World Models as Active Coaches for Compositional Robot Skills</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2609.39685v1" rel="noopener" aria-label="阅读 RoboCoach 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2609.39685v1#S4.SS3" rel="noopener" aria-label="查看 RoboCoach 的§4.3 · 图 3、表 3">§4.3 · 图 3、表 3</a>
+      </div>
+    </article>
+    <article id="paper-skill-discovery" class="embodied-paper" data-catalog-card data-added="2026-12-12" data-routes="improver curriculum evaluation" data-search="What Stops Recursive Self Improvement 失败案例 负结果 冰箱 技能库 评测 2609.31760v1" role="listitem" aria-labelledby="embodied-paper-35">
+      <h3 id="embodied-paper-35" title="What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Discovery">123 轮技能发现</h3>
+      <p class="embodied-paper-meta">2026-09-23 · v1 · 技术报告</p>
+      <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">任务课程</span><span class="embodied-paper-tag">定义与评测</span></div>
+      <p class="embodied-paper-summary"><strong>为什么技能越积越多，任务仍没完成</strong>从失败中补写技能、接入新感知模型并调整调用规则。长任务反复卡在开头，后段技能几乎得不到练习。</p>
+      <p class="embodied-paper-boundary">单次长期运行有人工维护，模型与评测条件也发生过变化。</p>
+      <details class="embodied-paper-notes">
+        <summary>方法与实验</summary>
+        <p>任务要求将调味品放入冰箱顶层。系统学会在看不见目标时主动换视角，但识别出搁板后仍常选错最上层。分步骤验收会反复奖励前段修补。</p>
+        <p>在 RoboCasa 厨房仿真中，123 轮共接受 57 项技能修改，其中 51 项集中在感知。冰箱目标任务的 486 次已完成的试验中没有成功案例。读这类实验时应追踪每一步被实际执行的次数。</p>
+        <p class="embodied-paper-source">Jiaming Wang · <cite lang="en">What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Discovery</cite></p>
+      </details>
+      <div class="embodied-paper-links">
+        <a href="https://arxiv.org/abs/2609.31760v1" rel="noopener" aria-label="阅读 123 轮技能发现 的原始论文">原始论文 <span aria-hidden="true">↗</span></a>
+        <a href="https://arxiv.org/html/2609.31760v1#A2.T5" rel="noopener" aria-label="查看 123 轮技能发现 的§3、§6 · 附表 5">§3、§6 · 附表 5</a>
+      </div>
+    </article>
     <article class="embodied-paper" data-catalog-card data-routes="evaluation" data-search="Physical AI 综述 Toward Recursive Self-Improvement in Physical AI  定义 评测 R1 R2 改进器 递归性  定义与评测" role="listitem" aria-labelledby="embodied-paper-1">
       <h3 id="embodied-paper-1" title="Toward Recursive Self-Improvement in Physical AI">Physical AI 综述</h3>
       <p class="embodied-paper-meta">2026-10-21 · v1 · 预印本</p>
@@ -179,13 +452,13 @@
     </article>
     <article class="embodied-paper" data-catalog-card data-routes="improver recovery" data-search="LoopROS LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints [&#x27;experience applicability rules&#x27;, &#x27;parameterized segment motion settings&#x27;, &#x27;executable tool routines and reusable constraints&#x27;] [&#x27;RoboDojo 42 tasks, five-category aggregation; across-episode curve and module ablations are separate protocols&#x27;, &#x27;HEI-Rebot-Lift: bimanual peeling, slicing and coffee preparation, 10 trials each&#x27;, &#x27;separate six-object target-switching adaptation tests, 20 episodes per round&#x27;] logical constraints and segmentwise trajectory tuning with across-episode resource reuse 改进器与工具 监督与恢复" role="listitem" aria-labelledby="embodied-paper-15">
       <h3 id="embodied-paper-15" title="LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints">LoopROS</h3>
-      <p class="embodied-paper-meta">2026-11-18 · v2 · 预印本</p>
+      <p class="embodied-paper-meta">2026-12-10 · arXiv v1 · 预印本</p>
       <div class="embodied-paper-tags" aria-label="研究路线"><span class="embodied-paper-tag">改进器与工具</span><span class="embodied-paper-tag">监督与恢复</span></div>
       <p class="embodied-paper-summary">结合逻辑约束、分段轨迹调整与跨回合经验复用。</p>
-      <p class="embodied-paper-boundary"><strong>阅读边界：</strong>Preprints.org v2，尚未同行评审。</p>
+      <p class="embodied-paper-boundary">RoboDojo 仿真、三项真机任务和物体切换后的适应实验分别报告。</p>
       <div class="embodied-paper-links">
         <a href="embodied-improvers.html#loopros" aria-label="阅读 LoopROS 的专题梳理">专题梳理 <span aria-hidden="true">→</span></a>
-        <a href="https://www.preprints.org/manuscript/202611.1563/v2" rel="noopener" aria-label="阅读 LoopROS 的原始论文">原始论文</a>
+        <a href="https://arxiv.org/abs/2612.16642v1" rel="noopener" aria-label="阅读 LoopROS 的 arXiv 论文">原始论文</a>
       </div>
     </article>
     <article class="embodied-paper" data-catalog-card data-routes="world policy" data-search="VLAW VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model 真实成功与失败数据适配视频世界模型；筛选合成和真实成功轨迹更新策略；首轮真实标签校准VLM奖励模型。 DROID Franka Panda，五类实机操作，两轮改进；世界模型交互事件与视频重放评测。 [&#x27;world&#x27;, &#x27;policy&#x27;] 世界模型与仿真 策略学习" role="listitem" aria-labelledby="embodied-paper-16">

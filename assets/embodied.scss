@@ -47,6 +47,24 @@
 .embodied-catalog select { width: 100%; padding: .6rem .65rem; }
 .embodied-catalog button { padding: .6rem .85rem; cursor: pointer; }
 .embodied-catalog button:hover { border-color: var(--rsi-teal); color: var(--rsi-teal); }
+.embodied-catalog-recent {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  width: fit-content;
+  min-height: 2rem;
+  cursor: pointer;
+  color: var(--rsi-ink);
+  font-size: .9rem;
+}
+.embodied-catalog-recent input[type="checkbox"] {
+  width: 1.05rem;
+  height: 1.05rem;
+  min-height: 0;
+  padding: 0;
+  accent-color: var(--rsi-teal);
+}
 .embodied-catalog input:focus-visible,
 .embodied-catalog select:focus-visible,
 .embodied-catalog button:focus-visible {
@@ -74,6 +92,18 @@
   background: var(--rsi-paper);
 }
 .embodied-paper:hover { border-color: var(--rsi-teal); }
+.embodied-paper[id] { scroll-margin-top: 5.5rem; }
+.embodied-paper:target { outline: 2px solid var(--rsi-teal); outline-offset: 2px; }
+.embodied-paper-summary > strong { display: block; margin-bottom: .25rem; }
+.embodied-paper-notes {
+  margin-bottom: .45rem;
+  border-top: 1px solid var(--rsi-line);
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+.embodied-paper-notes summary { padding: .55rem 0; cursor: pointer; color: var(--rsi-teal); font-weight: 600; }
+.embodied-paper-notes p { line-height: 1.75; margin-bottom: .65rem; }
+.embodied-paper-source { color: var(--rsi-muted); font-size: .82rem; }
 #quarto-document-content .embodied-paper h3 {
   margin: 0 0 .35rem;
   line-height: 1.45;
@@ -99,8 +129,10 @@
 .embodied-paper-links a { display: inline-flex; align-items: center; min-height: 36px; }
 .embodied-catalog-empty { padding: 1.2rem; background: var(--rsi-surface); border-left: 3px solid var(--rsi-teal); }
 @media (max-width: 640px) {
-  .embodied-catalog-controls { grid-template-columns: minmax(0, 1fr); }
-  .embodied-catalog-controls button { justify-self: start; }
+  .embodied-catalog-controls { grid-template-columns: minmax(0, 1fr) auto; gap: .65rem; }
+  .embodied-catalog-field { grid-column: 1 / -1; }
+  .embodied-catalog-recent { grid-column: 1; grid-row: 3; min-height: 44px; }
+  .embodied-catalog-controls button { grid-column: 2; grid-row: 3; padding-inline: .55rem; }
   .embodied-catalog-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media print {

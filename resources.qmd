@@ -40,7 +40,9 @@ Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、
 
 ## 具身 RSI 专题的范围与核验
 
-专题核验截止 **2026-11-30**，以提供的调研清单为起点，覆盖 **19 篇**方向综述、方法与评测工作。它是围绕研究问题组织的专题综述，未执行穷尽数据库检索，不构成系统综述或完整领域排行榜。
+专题以 **2026-11-30** 首轮收录的 19 篇工作为基础。**2026-12-12** 在[路线总览与论文索引](embodied-overview.qmd#paper-index)增补 16 篇，现共 **35 篇**。本轮定向检索了机器人自改进、训练程序适应、技能演化、世界模型、干预与评测相关论文，按研究问题选读原文，未作穷尽检索。
+
+新增卡片标出所用版本，并链接到原文实验或评测设计。新增收录日期与论文首发日期不同。原有专题章节保留各自的核对日期。LoopROS 新增的 [arXiv v1](https://arxiv.org/abs/2612.16642v1) 与 [Preprints.org v2](https://www.preprints.org/manuscript/202611.1563/v2) 共用一个条目。
 
 **单篇更新：2026-12-01**，根据提供的 `RoboEvo2_梳理.md` 与 [RoboEvo² v1 原文](https://arxiv.org/html/2611.34675v1)新增[论文精读](roboevo2.qmd)，包含方法、公式、实验、教学设例及代码入口；这一日期不表示其他 18 篇均已重新核验。
 
@@ -64,7 +66,7 @@ Shuaiqi Liu、Zhengkai Lin、Yuxiang Zhang、Yuanyi Ren、Yue Wu、Yongbin Li、
 | EmbodiRSI | 训练期恢复使用仿真特权信息，最终自主执行另行解释 | [策略章节](embodied-harness-policy.qmd) |
 | Real2Worlds2Real | 可执行仿真世界与流程技能；区分数字孪生比较、世界多样性与技能复用实验 | [完整精读](real2worlds2real.qmd) · [DAgger 补充](real2worlds2real.qmd#dagger) |
 | Embodied-Harness | Actor / Reflector 权重冻结，跨轮更新操作指导与经验；RMBench 考察单回合内记忆，实机 96.7% 对应 29/30 | [完整精读](embodied-harness.qmd) |
-| LoopROS | 采用 Preprints.org v2；不沿用搜索可能返回的旧版标题或分数 | [改进器章节](embodied-improvers.qmd) |
+| LoopROS | 分别注明两个平台的版本，区分仿真总评、跨回合曲线与真机实验 | [改进器章节](embodied-improvers.qmd#loopros) |
 
 专题中的成功率不跨不同基准、子集、重试、接管或反馈权限直接排序。实验建议强调独立测试、预算匹配和知识继承对照，详见[证据与评测](embodied-evaluation.qmd)。
 
